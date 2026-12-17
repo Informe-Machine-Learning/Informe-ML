@@ -31,13 +31,11 @@ Abrir cualquiera de los dos notebooks y ejecutar sus celdas de arriba abajo con 
 - Ambos notebooks cargan las mismas ocho variables de entrada y separan la etiqueta `Depression`.
 - La división aleatoria usa 80 % para entrenamiento y 20 % para prueba, estratificados por la etiqueta, con `random_state=42`. Usar el mismo CSV original en los dos notebooks para conservar la partición.
 - El preprocesamiento aplica `StandardScaler` a edad, promedio acumulado y horas de estudio o trabajo. Las cinco variables restantes se codifican con `OneHotEncoder`.
-- La sección final de cada notebook muestra cómo incorporar el preprocesamiento al `Pipeline` de cada modelo. El ajuste usa solo entrenamiento y el accuracy se calcula sobre prueba.
+- La sección «Entrenar y evaluar los modelos» de cada notebook muestra cómo incorporar el preprocesamiento al `Pipeline` de cada modelo. El ajuste usa solo entrenamiento y el accuracy se calcula sobre prueba.
 
-## Continuación del trabajo
+## Contenido de los notebooks
 
-| Notebook | Experimento inicial | Variaciones |
+| Notebook | Experimento principal | Variaciones sobre la mejor configuración |
 | --- | --- | --- |
-| `01_redes_neuronales.ipynb` | Issue 2 · Cinco topologías de red | Issue 4 · Dos valores de un hiperparámetro de la red ganadora |
-| `02_arboles_decision.ipynb` | Issue 3 · Diez árboles con profundidades de 1 a 10 | Issue 5 · Dos valores de un hiperparámetro del árbol ganador y verificación de la entrega |
-
-Los issues 2 y 3 pueden avanzar en paralelo. Los issues 4 y 5 parten de los resultados de su notebook respectivo.
+| `01_redes_neuronales.ipynb` | Cinco topologías de red | Dos valores de `alpha` |
+| `02_arboles_decision.ipynb` | Diez árboles con profundidades de 1 a 10 | Dos valores de `min_samples_leaf` |
